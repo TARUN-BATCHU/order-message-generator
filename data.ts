@@ -287,7 +287,7 @@ export const MERCHANTS: Merchant[] = [
  { id: '284', name: 'JAYA VENKATESWARA ENTERPRISES', gstin: '37ADSPK7180L1ZQ', address: 'VIJAYAWADA', phone: '9848129250', phone2: '' },
  { id: '285', name: 'ASHOKA TRADERS', gstin: '37ABPPB1797F1ZG', address: 'VIJAYAWADA', phone: '9246915011', phone2: '' },
  { id: '286', name: 'AJAYA TRADERS', gstin: '37BTQPG6399C1ZT', address: 'VIJAYAWADA', phone: '8686500509', phone2: '' },
- { id: '287', name: 'AKHILI ENTERPRISES', gstin: '37BSSPP9034Q1ZI', address: 'VIJAYAWADA', phone: '9441503044', phone2: '' },
+ { id: '287', name: 'AKHILA ENTERPRISES', gstin: '37BSSPP9034Q1ZI', address: 'VIJAYAWADA', phone: '9441503044', phone2: '' },
  { id: '288', name: 'BALAJI DALLS & GENERAL MERCHANTS', gstin: '37AEMPP9834M1ZI', address: 'VIJAYAWADA', phone: '9490041734', phone2: '' },
  { id: '289', name: 'BHANU ENTERPRISES', gstin: '37ABJPT5187F1Z4', address: 'VIJAYAWADA', phone: '9848571533', phone2: '' },
  { id: '290', name: 'BHARAT ENTERPRISES', gstin: '37BSCPG7886D1ZI', address: 'VIJAYAWADA', phone: '9346474425', phone2: '' },
@@ -448,6 +448,8 @@ export const MERCHANTS: Merchant[] = [
  { id: '445', name: 'SWAPNA PULSES AND PROCESSING UNIT', gstin: '37AJZPK4431D1ZZ', address: 'Guntur', phone: '9133653999', phone2: '' },
  { id: '446', name: 'SURYA PULSES AND PROCESSING UNIT', gstin: '37AFBFS7904R1Z8', address: 'Guntur', phone: '9490474323', phone2: '' },
  { id: '447', name: 'SRI VASAVI DALL MILL', gstin: 'AHTPP2232R', address: 'TADEPALIGUDAM', phone: '9032638637', phone2: '' },
+ { id: '448', name: 'TANGUTURI HANUMANTH RAO AND COMPNANY', gstin: '37AABFT2327C127', address: 'GUDIVADA', phone: '9440284270', phone2: '' },
+ { id: '449', name: 'D VIJAYA LAKSHMI TRADING COMPANY', gstin: 'AUAPG8599G', address: 'VIJAYAWADA', phone: '9959761296', phone2: '' },
 
 ];
 
